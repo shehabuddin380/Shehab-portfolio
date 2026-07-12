@@ -29,7 +29,7 @@ const projects = [
     description: "Hotel reservation backend with room availability, booking management, and authentication built on Django.",
     tags: ["Python", "Django", "JWT", "REST"],
     github: "https://github.com/shehabuddin380",
-    demo: "#",
+    demo: "https://hotel-frontend-ot7v.vercel.app/",
   },
   {
     id: 4,
@@ -39,7 +39,7 @@ const projects = [
     description: "Modern React interface for the hotel booking system with real-time availability display and booking forms.",
     tags: ["React", "JavaScript", "CSS"],
     github: "https://github.com/shehabuddin380",
-    demo: "https://hotel-frontend-ot7v.vercel.app/",
+    demo: "https://hotel-booking-website-zpp5.vercel.app/admin/login/?next=/admin/",
   },
   {
     id: 5,
@@ -49,7 +49,7 @@ const projects = [
     description: "Task tracking app with user authentication, task assignment, priority levels, and deadline management.",
     tags: ["Python", "Django", "PostgreSQL"],
     github: "https://github.com/shehabuddin380",
-    demo: "https://hotel-booking-website-zpp5.vercel.app/admin/login/?next=/admin/",
+    demo: "#",
   },
 ];
 
