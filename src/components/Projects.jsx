@@ -18,7 +18,7 @@ const projects = [
     title: "PhiMart Client",
     description: "React frontend for PhiMart — responsive UI with product filtering, cart state management, and smooth checkout flow.",
     tags: ["React", "JavaScript", "Tailwind CSS"],
-    github: "https://github.com/shehabuddin380",
+    github: "https://github.com/shehabuddin380/phimart-client",
     demo: "https://phimart-client-nu.vercel.app/",
   },
   {
