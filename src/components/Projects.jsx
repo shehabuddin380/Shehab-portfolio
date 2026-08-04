@@ -8,7 +8,7 @@ const projects = [
     title: "PhiMart",
     description: "A full-featured e-commerce platform with product listings, cart management, and order tracking built with Django REST Framework.",
     tags: ["Python", "Django", "REST API", "PostgreSQL"],
-    github: "https://github.com/shehabuddin380",
+    github: "https://github.com/shehabuddin380/PhiMart",
     demo: "https://phi-mart-pied.vercel.app/api/v1/auth/",
   },
   {
@@ -51,6 +51,7 @@ const projects = [
     github: "https://github.com/shehabuddin380",
     demo: "#",
   },
+  
 ];
 
 const Projects = ({ darkMode }) => {
