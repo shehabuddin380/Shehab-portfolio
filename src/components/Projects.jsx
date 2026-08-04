@@ -28,7 +28,7 @@ const projects = [
     title: "Hotel Booking",
     description: "Hotel reservation backend with room availability, booking management, and authentication built on Django.",
     tags: ["Python", "Django", "JWT", "REST"],
-    github: "https://github.com/shehabuddin380",
+    github: "https://github.com/shehabuddin380/Hotel-Booking-Website",
     demo: "https://hotel-frontend-ot7v.vercel.app/",
   },
   {
