@@ -48,7 +48,7 @@ const projects = [
     title: "Task Management",
     description: "Task tracking app with user authentication, task assignment, priority levels, and deadline management.",
     tags: ["Python", "Django", "PostgreSQL"],
-    github: "https://github.com/shehabuddin380",
+    github: "https://github.com/shehabuddin380/task_managemant_django",
     demo: "#",
   },
   
