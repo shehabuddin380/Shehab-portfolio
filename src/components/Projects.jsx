@@ -51,6 +51,16 @@ const projects = [
     github: "https://github.com/shehabuddin380/task_managemant_django",
     demo: "#",
   },
+   {
+    id: 6,
+    terminal: "python manage.py migrate",
+    icon: "✅",
+    title: "Event Management",
+    description: "Task tracking app with user authentication, task assignment, priority levels, and deadline management.",
+    tags: ["Python", "Django", "PostgreSQL"],
+    github: "https://github.com/shehabuddin380/task_managemant_django",
+    demo: "#",
+  },
   
 ];
 
