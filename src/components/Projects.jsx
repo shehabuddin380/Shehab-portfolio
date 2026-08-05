@@ -58,7 +58,7 @@ const projects = [
     title: "Event Management",
     description: "Task tracking app with user authentication, task assignment, priority levels, and deadline management.",
     tags: ["Python", "Django", "PostgreSQL"],
-    github: "https://github.com/shehabuddin380/task_managemant_django",
+    github: "https://github.com/shehabuddin380/Event-management2",
     demo: "#",
   },
   
