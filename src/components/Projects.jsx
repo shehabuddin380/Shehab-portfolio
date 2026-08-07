@@ -43,7 +43,7 @@ const projects = [
   },
   {
     id: 5,
-    terminal: "python manage.py migrate",
+    terminal: "python manage.py runserver",
     icon: "✅",
     title: "Task Management",
     description: "Task tracking app with user authentication, task assignment, priority levels, and deadline management.",
