@@ -49,7 +49,7 @@ const projects = [
     description: "Task tracking app with user authentication, task assignment, priority levels, and deadline management.",
     tags: ["Python", "Django", "PostgreSQL","React.js","tailwindcss","JavaScript","REST API"],
     github: "https://github.com/shehabuddin380/task_managemant_django",
-    demo: "#",
+    demo: "https://task-managemant-django.vercel.app/",
   },
    {
     id: 6,
