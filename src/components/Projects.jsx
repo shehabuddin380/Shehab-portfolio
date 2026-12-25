@@ -38,7 +38,7 @@ const projects = [
     title: "Hotel Frontend",
     description: "Modern React interface for the hotel booking system with real-time availability display and booking forms.",
     tags: ["React", "JavaScript", "Tailwindcss"],
-    github: "https://github.com/shehabuddin380/hotel-frontend",
+    github: "https://github.com/shehabuddin380/hotel-frontend", 
     demo: "https://hotel-frontend-ot7v.vercel.app/",
   },
   {
